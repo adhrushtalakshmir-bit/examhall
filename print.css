@@ -1,0 +1,24 @@
+.chart-grid{display:grid;gap:7px}
+.chart-seat{border:1px solid #b9c8d4;border-radius:8px;padding:10px;min-height:85px;display:flex;flex-direction:column;gap:3px;overflow-wrap:anywhere}
+.chart-seat small,.chart-heading p{color:#50647a}
+.chart-seat b{color:#087f70}
+.chart-empty{background:#f1f5f8;color:#50647a}
+.chart-heading{margin-bottom:14px}
+.chart-controls{margin-bottom:16px}
+@media print{
+ @page{margin:12mm}
+ body,.shell,main,.stack{display:block!important;background:white!important;color:#111!important;min-height:0!important}
+ .sidebar,header,.chart-controls,main>h1,main>.subtitle,dialog,#toast{display:none!important}
+ main{padding:0!important;max-width:none!important;margin:0!important}
+ .chart-sheet{padding:0!important;border-radius:0!important;break-after:page;page-break-after:always}
+ .chart-sheet:last-child{break-after:auto;page-break-after:auto}
+ .chart-heading{border-bottom:1px solid #777;padding-bottom:8px}
+ .chart-grid{gap:4px}
+ .chart-seat{min-height:58px;padding:5px;border:1px solid #777;border-radius:2px;break-inside:avoid;font-size:10pt}
+ .chart-seat small{font-size:8pt}
+ .chart-seat b{color:#111}
+ .chart-empty{background:white}
+ .tablewrap{overflow:visible}
+ tr{break-inside:avoid}
+ thead{display:table-header-group}
+}
